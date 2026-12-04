@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; connect-src 'self' blob:; object-src 'none'; base-uri 'none'">
+  <title>Device Lab</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="../dist/renderer.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">✳</span>Device Lab</div>
+    <div class="top-actions"><span>Local workspace</span><button id="open-design" type="button">Open project folder ↗</button></div>
+  </header>
+  <main>
+    <section class="chat" aria-labelledby="project-name">
+      <div class="project-title">
+        <p class="eyebrow">Lighting prototype</p>
+        <h1 id="project-name">Motion lamp</h1>
+        <p>Change the design here. Try the behavior on the right.</p>
+      </div>
+      <div id="messages" class="messages" role="log" aria-live="polite" aria-label="Design conversation">
+        <article class="message lab"><span class="speaker">DEVICE LAB</span><p>Motion in darkness turns the lamp on. It switches off 120 seconds after the latest motion.</p></article>
+      </div>
+      <div class="composer">
+        <div class="suggestions" aria-label="Example design edits">
+          <button type="button" data-prompt="Make the shade wider">Wider shade</button>
+          <button type="button" data-prompt="Set timeout to 30 seconds">30 s timeout</button>
+          <button type="button" data-prompt="Use a graphite finish">Graphite finish</button>
+        </div>
+        <form id="prompt-form">
+          <label class="sr-only" for="prompt">Describe a design change</label>
+          <input id="prompt" placeholder="Describe a design change…" maxlength="280" required autocomplete="off">
+          <button type="submit" aria-label="Apply design change">↑</button>
+        </form>
+        <p class="composer-note">Local command editor · Codex can edit the project file</p>
+      </div>
+    </section>
+    <section class="workbench" aria-label="Motion lamp workbench">
+      <div class="viewer">
+        <div class="viewport" id="viewport" aria-label="Interactive 3D lamp preview"></div>
+        <div class="viewer-info"><span class="eyebrow">3D preview</span><span id="engine" role="status">Preparing preview</span></div>
+        <div class="lamp-state" id="lamp-state" role="status"><span></span>Off</div>
+        <div class="viewer-footer"><span id="dimensions"></span><button id="reset-view" type="button">Reset view</button></div>
+      </div>
+      <p id="geometry-error" hidden role="status"></p>
+      <div class="sim-panel">
+        <div class="sim-heading"><div><h2>Behavior simulation</h2><p id="clock" aria-live="polite"></p></div><button id="run-tests" type="button">Run tests</button></div>
+        <div class="controls" aria-label="Simulator controls">
+          <div class="segments" aria-label="Ambient light"><button id="daylight" type="button" aria-pressed="false">Daylight</button><button id="dark" type="button" aria-pressed="true">Dark</button></div>
+          <button id="motion" type="button">Trigger motion</button>
+          <button id="advance" type="button">+15 s</button>
+          <button id="reset" type="button">Reset</button>
+        </div>
+        <ul id="results" aria-live="polite"></ul>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

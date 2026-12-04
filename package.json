@@ -1,0 +1,19 @@
+{
+  "name": "device-lab",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "app/main.cjs",
+  "scripts": {
+    "build": "esbuild app/renderer.js --bundle --format=iife --outfile=dist/renderer.js",
+    "start": "npm run build && electron .",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "electron": "45.6.1",
+    "esbuild": "0.28.2"
+  }
+}
