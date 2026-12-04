@@ -1,0 +1,31 @@
+Device Lab motion lamp analog front end and LED load
+* Values in braces are filled by run-spice.mjs. Voltages use a common ground.
+VUSB usb 0 {usb}
+VREG 3v3 0 {rail}
+RLEDR 3v3 sense_top {ldrOhms}
+R6 sense_top adc {series}
+R7 adc 0 {lower}
+C1 adc 0 100n
+
+* GPIO high, low, or high impedance at reset using a high series resistance.
+VGPIO gpio 0 {gpio}
+R4 gpio base {baseSeries}
+R5 base 0 {basePull}
+Q1 drain base 0 Q1
+* Approximate small-signal 2N3904 model. Bound saturation separately in tests.
+.model Q1 NPN(Is=7e-15 Bf=180 Br=4 Rc=1 Rb=10 Re=0.1)
+
+* Diode voltage-drop bounds, plus 1-ohm dynamic resistance for convergence.
+R1 usb anode1 {ballast}
+R2 usb anode2 {ballast}
+R3 usb anode3 {ballast}
+VLED1 anode1 diode1 {ledDrop}
+VLED2 anode2 diode2 {ledDrop}
+VLED3 anode3 diode3 {ledDrop}
+D1 diode1 drain DCLAMP
+D2 diode2 drain DCLAMP
+D3 diode3 drain DCLAMP
+.model DCLAMP D(Is=1e-9 N=1 Rs=1)
+
+.op
+.end

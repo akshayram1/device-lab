@@ -1,0 +1,12 @@
+{
+  "name": "device-lab-electronics-simulation",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node run-spice.mjs"
+  },
+  "dependencies": {
+    "eecircuit-engine": "1.9.0"
+  }
+}

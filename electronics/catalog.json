@@ -1,0 +1,89 @@
+{
+  "market": "IN",
+  "currency": "INR",
+  "checked": "2026-12-04",
+  "target": {
+    "logicMv": 3300,
+    "adcPin": 4,
+    "motionPin": 7,
+    "lampPin": 10,
+    "requiresPresoldered": true,
+    "firmwareTarget": "esp32c3"
+  },
+  "boards": [
+    {
+      "id": "hubtronics-hw466a", "board": "ESP32-C3 Super Mini HW-466A", "seller": "Hubtronics",
+      "sku": "07335", "pricePaise": 25900, "gst": "included", "availability": "in_stock",
+      "logicMv": 3300, "adcPins": [4], "gpioPins": [7, 10], "presoldered": true, "firmwareTarget": "esp32c3",
+      "url": "https://hubtronics.in/microcontroller-development-boards/esp32-c3-super-mini-soldered?limit=50"
+    },
+    {
+      "id": "hubtronics-hw466b", "board": "ESP32-C3 Super Mini HW-466B", "seller": "Hubtronics",
+      "sku": "07333", "pricePaise": 24900, "gst": "included", "availability": "in_stock",
+      "logicMv": 3300, "adcPins": [4], "gpioPins": [7, 10], "presoldered": false, "firmwareTarget": "esp32c3",
+      "url": "https://hubtronics.in/electronics/development-boards/microcontroller-development-boards/esp32-c3-super-mini-unsoldered?order=ASC&sort=p.price"
+    },
+    {
+      "id": "robodium-r1544", "board": "ESP32-C3 Super Mini", "seller": "Robodium",
+      "sku": "R1544", "pricePaise": 29000, "gst": "included", "availability": "in_stock",
+      "logicMv": 3300, "adcPins": [4], "gpioPins": [7, 10], "presoldered": true, "firmwareTarget": "esp32c3",
+      "url": "https://robodium.com/collections/development-boards/products/esp32-c3-super-mini-development-board-soldered-headers"
+    },
+    {
+      "id": "flyrobo-4745", "board": "ESP32-C3 Super Mini", "seller": "FlyRobo",
+      "sku": "4745", "pricePaise": 35200, "gst": "included", "availability": "in_stock",
+      "logicMv": 3300, "adcPins": [4], "gpioPins": [7, 10], "presoldered": null, "firmwareTarget": "esp32c3",
+      "url": "https://www.flyrobo.in/esp32-c3-supermini-development-board-wifi-bluetooth-usb-c-soldered",
+      "note": "Title says soldered and description says unsoldered. Resolve with vendor before ranking as pre-soldered."
+    },
+    {
+      "id": "etstore-e9946", "board": "WCH CH32V003F4P6 development board", "seller": "Emerging Technologies",
+      "sku": "E9946", "pricePaise": 5000, "gst": "included", "availability": "sold_out",
+      "logicMv": 3300, "adcPins": [], "gpioPins": [], "presoldered": null, "firmwareTarget": "ch32v003",
+      "url": "https://www.etstore.in/products/e9946",
+      "note": "The direct SKU shows sold out and calls for a WCH-LinkE. A lamp port needs pin mapping, firmware and a separate emulator or bench path."
+    },
+    {
+      "id": "hubtronics-nano", "board": "Nano Type-C with ATmega328PB", "seller": "Hubtronics",
+      "pricePaise": 24900, "gst": "included", "availability": "in_stock",
+      "logicMv": 5000, "adcPins": [], "gpioPins": [], "presoldered": true, "firmwareTarget": "atmega328pb",
+      "url": "https://hubtronics.in/microcontroller-development-boards?order=ASC&sort=p.price",
+      "note": "The lamp can be redesigned for AVR. Its 5 V signal levels, pinout, and binary would need a separate verified design."
+    }
+  ],
+  "components": [
+    {
+      "refs": ["PIR1"], "part": "HC-SR501 PIR sensor", "seller": "Robosap", "sku": "ri-2176",
+      "unitsNeeded": 1, "unitsPerPack": 1, "packPaise": 6490, "gst": "included",
+      "url": "https://robosap.in/product/hc-sr501-pir-motion-sensor-module/"
+    },
+    {
+      "refs": ["LDR1"], "part": "GL5528 photoresistor", "seller": "Robu",
+      "unitsNeeded": 1, "unitsPerPack": 1, "packPaise": 1600, "gst": "as listed",
+      "url": "https://robu.in/product/5mm-ldr-sensor-photoresistor-photo-cell-10-20k-gl5528/",
+      "evidenceUrl": "https://robu.in/product-category/light-dependant-resistors-ldr/"
+    },
+    {
+      "refs": ["Q1"], "part": "2N3904 TO-92 NPN", "seller": "Probots", "sku": "PRO1816",
+      "unitsNeeded": 1, "unitsPerPack": 1, "packPaise": 600, "gst": "included",
+      "url": "https://probots.co.in/2n3904-npn-transistor-40v-0-2a-to92.html"
+    },
+    {
+      "refs": ["D1", "D2", "D3"], "part": "Lumimax LED5WAW warm-white 5 mm LED", "seller": "DigiKey India",
+      "sku": "4491-LED5WAW-ND", "unitsNeeded": 3, "unitsPerPack": 1, "packPaise": 764, "gst": "confirm at checkout",
+      "url": "https://www.digikey.in/en/products/filter/led-indication-discrete/2800k/105?s=N4IgjCBcoJwGwyqAxlAZgQwDYGcCmANCAG4B2UALgE4CuhIA9lANrhwAsAzAKxwgC6RAA4UoIAMrUAlqQDmIAL5KgA"
+    },
+    {
+      "refs": ["R1", "R2", "R3", "R4", "R5", "R6", "R7"],
+      "part": "150-piece 1/4 W resistor assortment, includes 3 × 220 Ω, 330 Ω, 10 kΩ, 22 kΩ, 100 kΩ",
+      "seller": "Probots", "sku": "PRO129", "unitsNeeded": 1, "unitsPerPack": 1, "packPaise": 9500,
+      "gst": "included", "url": "https://probots.co.in/assorted-resistor-box-1-4-watt.html",
+      "note": "Seller advises confirming the stocked resistor values."
+    },
+    {
+      "refs": ["C1"], "part": "100 nF / 50 V ceramic capacitor", "seller": "Robopro",
+      "unitsNeeded": 1, "unitsPerPack": 1, "packPaise": 100, "gst": "included",
+      "url": "https://robopro.in/shop/0-1uf-104-ceramic-capacitor/"
+    }
+  ]
+}

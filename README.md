@@ -1,6 +1,8 @@
 # Device Lab
 
-A local macOS workbench for a motion-sensing lamp. The design editor, lamp geometry, and virtual behavior share one project file.
+Device Lab develops and verifies electronics for a motion-sensing lamp. The reference design includes a sourced parts list, circuit, firmware, and local simulation.
+
+See the [electronics design and verification guide](electronics/README.md) for the wiring, pricing, simulator, and Codex model discovery.
 
 ## Run on macOS
 
@@ -25,4 +27,4 @@ Electron opens the chat-style editor and 3D workbench. A local Python worker bui
 
 Open **Open project folder** and open that folder in your existing Codex client. Ask Codex to edit `lamp.project.json`. The app validates and reloads the file when it changes. Editable fields are `shadeMm` (100–240), `heightMm` (140–340), `timeoutSeconds` (5–600), and `finish` (`sand`, `graphite`, or `forest`). The in-app editor handles local commands and the external Codex connection uses the shared file.
 
-The first slice covers the editable lamp model and deterministic behavior simulation. Firmware emulation with Velxio, electrical checks with WholeBoard, physical verification, an embedded Codex conversation, and a signed Mac installer are separate milestones.
+The existing workbench preview and the electronics verification tools run independently. The electronics guide documents the circuit and firmware, the remaining bench checks, and the current Codex connection.
